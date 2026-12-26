@@ -1,0 +1,87 @@
+#gamePanel{
+	/*display: none;*/
+	width: 300px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#gameTitle{
+	color: white;
+	width: 230px;
+	margin-left: auto;
+	margin-right: auto;
+	font-family: Times;
+        font-size: 30px;
+}
+#goToLoginText{
+	font-size: 10px;
+	float: right;
+
+}
+.goToRegisterText{
+	font-size: 10px;
+	float: right;
+
+}
+
+#goToRegisterButton {
+	color: #0066CC;
+}
+
+#goToLoginButton {
+	color: #0066CC;
+}
+
+#goToRegisterButton{
+}
+
+#loginPanelInner{
+	border: solid gray 1px;
+	padding: 15px;
+}
+
+
+#loginPanel{
+	padding: 20px;
+	width: 300px;
+	height: 500px;
+	color: black;
+	background-color: white;
+	margin-left: auto;
+	margin-right: auto;
+
+
+}
+#registerPanel{
+	/*display: none;*/
+	padding: 20px;
+	width: 300px;
+	height: 500px;
+	color: white;
+	background-color: gray;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+#registerPanelInner{
+	border: white 1px solid;
+	padding: 15px;
+}
+
+#screen{
+	color: white;
+	background-color: black;
+	width: 400px;
+	height: 600px;
+	overflow: scroll;
+}
+
+.response{
+	margin: 15px;
+}
+
+.haunting{
+	margin: 15px;
+	color: red;
+	font-style: italic;
+}
